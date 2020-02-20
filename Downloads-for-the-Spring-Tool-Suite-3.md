@@ -1,5 +1,3 @@
-## Releases of Spring Tool Suite 3:
-
 ### Spring Tool Suite 3.9.11
 
 #### full distribution on Eclipse 4.14
