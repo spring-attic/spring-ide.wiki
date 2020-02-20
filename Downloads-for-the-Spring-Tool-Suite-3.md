@@ -1,4 +1,4 @@
-### Spring Tool Suite 3.9.11
+### Spring Tool Suite 3.9.11 ([New and Noteworthy](https://docs.spring.io/sts/nan/v3911/NewAndNoteworthy.html))
 
 #### full distribution on Eclipse 4.14
 
